@@ -1,5 +1,3 @@
-# ActionBar
-
 Este componete muestra una barra de acciones, comumente usado para colocar botones que emiten acciones globales y formulario para filtradao de información.
 
 ### Propiedades
