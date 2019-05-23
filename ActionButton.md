@@ -1,0 +1,1 @@
+Este componente renderiza un botón en el ActionBar, con el fin de manejar.
