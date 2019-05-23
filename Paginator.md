@@ -1,0 +1,1 @@
+Rederiza un paginador.
