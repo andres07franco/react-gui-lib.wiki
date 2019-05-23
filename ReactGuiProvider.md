@@ -1,0 +1,1 @@
+Contexto utilizado para seleccionar el skin de los controles.
