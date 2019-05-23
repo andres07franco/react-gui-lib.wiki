@@ -1,0 +1,1 @@
+Renderiza un componente para busqueda avanzada de datos
