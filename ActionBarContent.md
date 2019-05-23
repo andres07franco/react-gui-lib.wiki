@@ -1,5 +1,3 @@
-# ActionBarContent
-
 Este componente despliga una baarra de acciones, comumnete se utilizar para colocar botones que realizan acciones globales.
 
 ### Propiedades
