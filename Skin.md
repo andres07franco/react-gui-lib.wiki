@@ -1,0 +1,1 @@
+Esta librería maneja por defecto dos tipos de Skion, Material y WinXP.
