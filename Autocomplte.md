@@ -1,0 +1,1 @@
+Este es un componente que renderiza un campo con una lista de opciones a seleccionar.
