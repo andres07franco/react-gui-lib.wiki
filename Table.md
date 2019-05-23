@@ -1,0 +1,1 @@
+Renderiza informasción de manera tabular.
